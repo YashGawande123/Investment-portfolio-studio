@@ -226,7 +226,7 @@ DARK_THEME_CSS = """
 """
 
 
-LOGO_DATA_URI = "data:image/png;base64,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"
+LOGO_DATA_URI = "data:image/png;base64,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"
 
 DEFAULT_PORTFOLIO = pd.DataFrame(
     {
@@ -621,7 +621,6 @@ def fetch_stock_fundamentals(ticker: str) -> dict:
             div_num = div_num * 100.0
 
         dte_num = _num(dte)
-        # Yahoo Finance sometimes reports D/E as percentage (e.g. 45.0) vs ratio (0.45)
         if dte_num is not None and dte_num > 10.0:
             dte_num = dte_num / 100.0
 
@@ -736,7 +735,6 @@ def compute_portfolio_metrics(
     portfolio["Target_Weight_Pct"] = equal_weight_pct
     portfolio["Drift_Pct"] = portfolio["Current_Weight_Pct"] - portfolio["Target_Weight_Pct"]
 
-    # HHI Concentration (0 to 10,000 scale, plus normalized 0-100)
     hhi_value = float(np.sum((portfolio["Current_Weight_Pct"] / 100.0) ** 2) * 10000.0)
     hhi_label = (
         "Well Spread" if hhi_value < 1500 else ("Moderate Concentration" if hhi_value < 2500 else "Concentrated")
@@ -827,7 +825,6 @@ def compute_portfolio_metrics(
         else 0.0
     )
 
-    # Risk-Adjusted & Benchmark Metrics (Beta, Alpha, Sharpe, Max Drawdown)
     n_obs = len(comp)
     rf_daily = (rf_annual_pct / 100.0) / 252.0
     if n_obs > 5:
@@ -857,7 +854,6 @@ def compute_portfolio_metrics(
         drawdown_series = pd.Series(dtype=float)
         max_drawdown_pct = 0.0
 
-    # Sector cumulative performance (Base ₹100) for line graph in Allocation & Drift
     sector_map_all = dict(zip(portfolio["Stock"], portfolio["Sector"]))
     sector_series_dict = {}
     for sec in sorted(set(sector_map_all.values())):
@@ -874,7 +870,6 @@ def compute_portfolio_metrics(
     else:
         sector_cumulative_performance = pd.DataFrame()
 
-    # Sector vs Stock Contribution to P&L (sum equals total_profit_loss)
     stock_contrib = portfolio[["Stock", "Sector", "Investment", "Current_Value", "Profit_Loss", "Return_Percentage"]].copy()
     stock_contrib["PNL_Share_Pct"] = (
         np.where(abs(total_profit_loss) > 1e-6, (stock_contrib["Profit_Loss"] / total_profit_loss) * 100.0, 0.0)
@@ -1381,9 +1376,6 @@ def render_dashboard(metrics: dict, period: str):
         ]
     )
 
-    # -------------------------------------------------------------------------
-    # TAB 1: Overview & P&L (kept & polished)
-    # -------------------------------------------------------------------------
     with tab1:
         overview_df = portfolio.copy()
         overview_df["Stock_Label"] = overview_df["Stock"].str.replace(".NS", "", regex=False)
@@ -1480,9 +1472,6 @@ def render_dashboard(metrics: dict, period: str):
         pnl_h = 330 if len(pnl_df) <= 10 else min(520, 330 + (len(pnl_df) - 10) * 14)
         render_chart(fig_pnl, key="pnl_chart", height=pnl_h, horizontal_legend=True)
 
-    # -------------------------------------------------------------------------
-    # TAB 2: Benchmark & Risk (+ Beta, Alpha, Sharpe, Max Drawdown)
-    # -------------------------------------------------------------------------
     with tab2:
         m1, m2, m3, m4 = st.columns(4, gap="small")
         m1.metric("Beta (vs Nifty)", f"{metrics['beta']:.2f}")
@@ -1519,7 +1508,6 @@ def render_dashboard(metrics: dict, period: str):
             fig_dd.update_layout(title="Portfolio Underwater Drawdown (%)")
             render_chart(fig_dd, key="dd_chart", height=205, horizontal_legend=False)
 
-        # Full-width stacked layout so adding 15-30+ stocks stays spacious and readable
         vol_df = risk_analysis.copy()
         vol_df["Stock_Label"] = vol_df["Stock"].str.replace(".NS", "", regex=False)
         vol_sorted = vol_df.sort_values("Volatility", ascending=True)
@@ -1628,10 +1616,6 @@ def render_dashboard(metrics: dict, period: str):
         corr_display = corr_sub.copy()
         corr_display.index = short_tickers
         corr_display.columns = short_tickers
-        custom_pair_grid = [
-            [[selected_corr_tickers[r], selected_corr_tickers[c]] for c in range(len(selected_corr_tickers))]
-            for r in range(len(selected_corr_tickers))
-        ]
 
         show_cells = len(selected_corr_tickers) <= 10
         fig_corr = px.imshow(
@@ -1664,9 +1648,6 @@ def render_dashboard(metrics: dict, period: str):
             f"({metrics['diversification_level']}) • HHI: **{metrics['hhi_value']:.0f}** ({metrics['hhi_label']})"
         )
 
-    # -------------------------------------------------------------------------
-    # TAB 3: Stock Deep Dive (52W H/L, 50/200-DMA, fundamentals w/ N/A fallback)
-    # -------------------------------------------------------------------------
     with tab3:
         stock_options = portfolio["Stock"].tolist()
         stock_labels = [
@@ -1692,6 +1673,9 @@ def render_dashboard(metrics: dict, period: str):
                 """,
                 unsafe_allow_html=True,
             )
+
+        low_52w = None
+        high_52w = None
 
         if not series.empty:
             last_px = float(series.iloc[-1])
@@ -1725,6 +1709,8 @@ def render_dashboard(metrics: dict, period: str):
             )
             fig_px.update_layout(hovermode="x unified")
             render_chart(fig_px, key="deep_dive_px_chart", height=290, horizontal_legend=True)
+        else:
+            st.info("No historical price series available for this stock in the selected period.")
 
         pe_str = f"{fundamentals['pe_ratio']:.2f}x" if fundamentals["pe_ratio"] is not None else "N/A"
         roe_str = f"{fundamentals['roe']:.2f}%" if fundamentals["roe"] is not None else "N/A"
@@ -1735,6 +1721,10 @@ def render_dashboard(metrics: dict, period: str):
             mcap_str = f"₹{mcap_val / 1e7:,.0f} Cr"
         else:
             mcap_str = "N/A"
+        if low_52w is not None and high_52w is not None:
+            range_52w_str = f"₹{low_52w:,.0f}–₹{high_52w:,.0f}"
+        else:
+            range_52w_str = "N/A"
 
         st.markdown(
             f"""
@@ -1746,23 +1736,19 @@ def render_dashboard(metrics: dict, period: str):
                     <div class="fund-tile"><div class="fund-k">Debt / Equity</div><div class="fund-v">{dte_str}</div></div>
                     <div class="fund-tile"><div class="fund-k">Dividend Yield</div><div class="fund-v">{div_str}</div></div>
                     <div class="fund-tile"><div class="fund-k">Market Cap</div><div class="fund-v">{mcap_str}</div></div>
-                    <div class="fund-tile"><div class="fund-k">52W Range</div><div class="fund-v">₹{low_52w:,.0f}–₹{high_52w:,.0f}</div></div>
+                    <div class="fund-tile"><div class="fund-k">52W Range</div><div class="fund-v">{range_52w_str}</div></div>
                 </div>
             </div>
             """,
             unsafe_allow_html=True,
         )
 
-    # -------------------------------------------------------------------------
-    # TAB 4: Allocation & Drift (Actual vs Equal/Target, HHI, P&L Attribution)
-    # -------------------------------------------------------------------------
     with tab4:
         a1, a2, a3 = st.columns(3, gap="small")
         a1.metric("HHI Concentration", f"{metrics['hhi_value']:.0f}", metrics["hhi_label"])
         a2.metric("Max Drift (abs)", f"{portfolio['Drift_Pct'].abs().max():.2f} pp")
         a3.metric("Equal Target Wt", f"{portfolio['Target_Weight_Pct'].iloc[0]:.2f}%")
 
-        # 1. Dumbbell / Lollipop Drift Chart (distinct from horizontal bar)
         drift_df = portfolio.copy()
         drift_df["Stock_Label"] = drift_df["Stock"].str.replace(".NS", "", regex=False)
         drift_df = drift_df.sort_values("Drift_Pct", ascending=True)
@@ -1819,7 +1805,6 @@ def render_dashboard(metrics: dict, period: str):
         drift_h = max(260, min(580, len(drift_df) * 34 + 125))
         render_chart(fig_drift, key="drift_chart", height=drift_h, horizontal_legend=True, left_margin=56)
 
-        # 2. Stock P&L Contribution (Horizontal Bars)
         sc_df = stock_contrib.copy().sort_values("Profit_Loss", ascending=True)
         sc_labels = sc_df["Stock"].str.replace(".NS", "", regex=False).tolist()
         sc_colors = ["#22c55e" if v >= 0 else "#ef4444" for v in sc_df["Profit_Loss"]]
@@ -1855,7 +1840,6 @@ def render_dashboard(metrics: dict, period: str):
         sc_h = max(260, min(540, len(sc_df) * 40 + 110))
         render_chart(fig_sc, key="stock_contrib_chart", height=sc_h, horizontal_legend=False, left_margin=78)
 
-        # 3. Sector Cumulative Performance (Line Graph, Base ₹100)
         sec_cum = metrics.get("sector_cumulative_performance", pd.DataFrame())
         if not sec_cum.empty:
             fig_secc = px.line(
@@ -1882,9 +1866,6 @@ def render_dashboard(metrics: dict, period: str):
         )
         render_table(drift_table.round(2), key="drift_table", height=210)
 
-    # -------------------------------------------------------------------------
-    # TAB 5: Holdings Table (+ CSV Export & Methodology Note)
-    # -------------------------------------------------------------------------
     with tab5:
         display_holdings = portfolio[
             [
